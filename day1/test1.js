@@ -7,3 +7,4 @@
 
 console.log("Hello welcome to Java Script");
 console.log("Hello Thank you and have a great day");
+console.log("Hello this line is from local machine..");
